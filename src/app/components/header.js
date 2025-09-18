@@ -25,7 +25,7 @@ export default function Header(){
         <>
             <nav className="relative bg-gray-200 dark:bg-[#1F1A1D] px-4 py-2 m-5 flex items-center justify-between shadow-md rounded-4xl">
                 <div>
-                    <Image src='/images/next.svg' width={100} height={100} alt="logo" className=" aspect-square object-contain m-auto h-12 md:h-10 lg:h-15 pt-0 md:pt-0 lg:pt-0 "/>
+                    <Image src='/images/logo1.png' width={100} height={100} alt="logo" className=" aspect-square object-contain m-auto h-12 md:h-10 lg:h-15 pt-0 md:pt-0 lg:pt-0 "/>
                 </div>
                 <div className="md:hidden">
                     <button className="text-4xl text-zinc-800 dark:text-zinc-100 font-extrabold text-shadow-lg text-shadow-red-100" onClick={()=>{changeHamState()}}> <FontAwesomeIcon icon={showHam? faHamburger:faTimes} /></button>
